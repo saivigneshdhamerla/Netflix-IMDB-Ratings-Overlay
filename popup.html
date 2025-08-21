@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Netflix Ratings Overlay</title>
+  <link rel="stylesheet" href="popup.css" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+</head>
+<body>
+  <h2>IMDb Ratings</h2>
+
+  <div class="card">
+    <h4>OMDb API Key</h4>
+    <p>Enter your OMDb API key to enable ratings.</p>
+    <input id="apikey" type="text" placeholder="Enter OMDb API key" />
+    <a href="https://www.omdbapi.com/apikey.aspx" target="_blank" rel="noreferrer">Get a free OMDb API key</a> <br>
+    <button id="save" class="btn-2"><span>Save</span></button>
+    <div id="status" aria-live="polite"></div>
+  </div>
+
+  <div class="card instructions">
+    <strong>How it works</strong>
+    <ol>
+      <li>Open Netflix and browse to any title.</li>
+      <li>The extension detects the title and fetches IMDb rating via OMDb.</li>
+      <li>A floating badge shows rating, votes, and year.</li>
+      <li>If rating is not updated, try refreshing the page and check for the rating.</li>
+    </ol>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
