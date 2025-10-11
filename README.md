@@ -1,5 +1,7 @@
 # Netflix-IMDB-Ratings-Overlay
 
+## Workikng Link: https://microsoftedge.microsoft.com/addons/detail/ieceaejplggnbkkkmkkdgpkljlpbhmgi
+
 ## Key Features and Highlights
 - Utilizes JavaScript for implementation
 - Integrates Netflix and IMDb ratings overlay feature
